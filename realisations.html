@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Réalisations de Lucas Sauval : travaux pratiques HTML/CSS réalisés en BTS CIEL et vidéo Tech Tutorial.">
+    <title>Réalisations – Lucas Sauval</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="entete">
+            <p class="nom">SAUVAL Lucas</p>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="realisations.html" aria-current="page">Réalisations</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Mes réalisations</h1>
+        <p>Voici une sélection des travaux pratiques réalisés en cours de BTS CIEL.</p>
+
+        <section>
+            <h2>Travaux pratiques</h2>
+
+            <div class="cartes">
+                <article class="carte">
+                    <img src="img/flexbox.png" alt="Capture d'écran du TP Flexbox" width="400" height="250"
+                        loading="lazy">
+                    <h3>TP Flexbox</h3>
+                    <p>Mise en page d'une interface avec Flexbox : alignement, répartition de l'espace et
+                        disposition en lignes et colonnes.</p>
+                    <a href="tp/flexbox/assets/flexbox.html">Voir le TP Flexbox</a>
+                </article>
+
+                <article class="carte">
+                    <img src="img/media-queries.png" alt="Capture d'écran du TP Media queries" width="400"
+                        height="250" loading="lazy">
+                    <h3>TP Media queries</h3>
+                    <p>Adaptation d'une page à toutes les tailles d'écran grâce aux media queries
+                        (approche mobile first).</p>
+                    <a href="tp/media-queries/index.html">Voir le TP Media queries</a>
+                </article>
+
+                <article class="carte">
+                    <img src="img/selecteur.png" alt="Capture d'écran du TP Sélecteurs CSS" width="400"
+                        height="250" loading="lazy">
+                    <h3>TP Sélecteurs CSS</h3>
+                    <p>Découverte et mise en pratique des sélecteurs CSS : classes, identifiants,
+                        combinateurs et pseudo-classes.</p>
+                    <a href="tp/selecteur/index.html">Voir le TP Sélecteurs</a>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Vidéo : Tech Tutorial</h2>
+            <p>Ma vidéo de présentation réalisée dans le cadre du cours.</p>
+
+            <video class="video" controls preload="metadata" poster="img/tech-tutorial-poster.jpg" width="640"
+                height="360">
+                <source src="video/Mon film.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos.
+                <a href="video/Mon film.mp4">Télécharger la vidéo</a>.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>Version 1.0 – édition hiver</p>
+    </footer>
+</body>
+
+</html>

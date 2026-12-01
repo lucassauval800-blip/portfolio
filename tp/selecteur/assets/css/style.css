@@ -1,0 +1,23 @@
+ol > li:first-child {
+    color: blue;
+}
+
+ol > li:first-child > ul > li {
+    color: red;
+}
+
+ol > li:first-child > ul > li:last-child {
+    color: green;
+}
+
+ol > li:last-child {
+    color: grey;
+}
+
+span span {
+    color: pink;
+}
+
+body {
+    font-family: "Coming Soon", cursive;
+}

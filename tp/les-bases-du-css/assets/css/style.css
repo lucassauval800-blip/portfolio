@@ -1,0 +1,20 @@
+div {
+    background-color: blue;
+
+}
+
+.bg-yellow {
+    background-color: yellow;
+}
+
+.bg-orange {
+    background-color: orange;
+}
+
+.marge-externe {
+    margin: 40px;
+}
+
+.marge-interne {
+    padding: 40px;
+}
